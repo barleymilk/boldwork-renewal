@@ -1,6 +1,10 @@
 import axios from 'axios';
+import { previewMode } from './preview/config';
+import { previewAdapter } from './preview/adapter';
 
-// Base API url
-axios.defaults.baseURL = 'http://localhost:8000';
+const api = axios.create({
+  baseURL: 'http://localhost:8000',
+  ...(previewMode ? { adapter: previewAdapter } : {}),
+});
 
-export default axios;
+export default api;

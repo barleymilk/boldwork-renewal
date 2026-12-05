@@ -1,5 +1,5 @@
 import Cookies from 'js-cookie';
-import axios from './axios.js';
+import { previewMode } from './preview/config';
 import React, { useState } from "react";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -29,6 +29,8 @@ function App() {
 
   // check if access token is present
   const [isLoggedIn, setIsLoggedIn] = useState(!!tokenCookie);
+
+  const canViewPages = isLoggedIn || previewMode;
 
   const handleLogin = () => {
     setIsLoggedIn(true);
@@ -71,7 +73,13 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Navigation isLoggedIn={isLoggedIn} onLogout={handleLogout} />
+        <Navigation isLoggedIn={canViewPages} onLogout={handleLogout} />
+        {previewMode && (
+          <div role="status" style={{ position: 'fixed', bottom: 12, right: 12, zIndex: 11000,
+            padding: '6px 12px', background: '#333', color: '#fff', borderRadius: 6, fontSize: 12 }}>
+            화면 미리보기 · 샘플 데이터 · 저장 불가
+          </div>
+        )}
         <Routes>
           <Route exact path="/" element={<Main />} />
           <Route path="/login" element={<Login onLogin={handleLogin} />} />
@@ -79,21 +87,21 @@ function App() {
           <Route path="/signup" element={<SignUp />} />
             <Route path="complete" element={<SignupComplete />} />
           <Route path="/upload">
-              <Route path="customer" element={isLoggedIn ? <UploadCallSelect /> : <Navigate to="/login" /> } />
-              <Route path="customer/existing" element={isLoggedIn ? <UploadCallExisting /> : <Navigate to="/login" />} />
-              <Route index element={isLoggedIn ? <UploadCall /> : <Navigate to="/login" />} />
-              <Route path="analysis" element={isLoggedIn ? <Analysis /> : <Navigate to="/login" />} />
-              <Route path="loading" element={isLoggedIn ? <Loading /> : <Navigate to="/login" />} />
+              <Route path="customer" element={canViewPages ? <UploadCallSelect /> : <Navigate to="/login" /> } />
+              <Route path="customer/existing" element={canViewPages ? <UploadCallExisting /> : <Navigate to="/login" />} />
+              <Route index element={canViewPages ? <UploadCall /> : <Navigate to="/login" />} />
+              <Route path="analysis" element={previewMode ? <Navigate to="/check/1" replace /> : isLoggedIn ? <Analysis /> : <Navigate to="/login" />} />
+              <Route path="loading" element={canViewPages ? <Loading /> : <Navigate to="/login" />} />
           </Route>
           <Route path="check">
-            <Route index element={isLoggedIn ? <CheckCall /> : <Navigate to="/login" />} />
-            <Route path=":id" element={isLoggedIn ? <Analysis /> : <Navigate to="/login" />} />
+            <Route index element={canViewPages ? <CheckCall /> : <Navigate to="/login" />} />
+            <Route path=":id" element={canViewPages ? <Analysis /> : <Navigate to="/login" />} />
           </Route>
           <Route path="info">
-            <Route index element={isLoggedIn ? <CustomerInfo /> : <Navigate to="/login" />} />
-            <Route path=":id" element={isLoggedIn ? <CustomerInfoDetail /> : <Navigate to="/login" />} />
+            <Route index element={canViewPages ? <CustomerInfo /> : <Navigate to="/login" />} />
+            <Route path=":id" element={canViewPages ? <CustomerInfoDetail /> : <Navigate to="/login" />} />
           </Route>
-          <Route path="mypage" element={isLoggedIn ? <MyPage /> : <Navigate to="/login" />} />
+          <Route path="mypage" element={canViewPages ? <MyPage /> : <Navigate to="/login" />} />
           {/*<Route path="/test_components" element={<TestComponents />} />*/}
         </Routes>
       </BrowserRouter>

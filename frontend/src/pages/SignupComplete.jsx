@@ -8,7 +8,7 @@ export default function SignupComplete() {
   const navigate = useNavigate();
 
   const location = useLocation();
-  const userName = location.state.userName;
+  const userName = location.state?.userName ?? "회원";
 
   /*
   const [consultantName, setConsultantName] = useState('');

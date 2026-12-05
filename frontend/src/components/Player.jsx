@@ -2,8 +2,7 @@ import React, { useRef, useState, useEffect, useCallback } from 'react';
 import styled from "styled-components";
 import { Button } from 'react-bootstrap';
 
-import WaveSurfer from 'https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.esm.js'
-import RegionsPlugin from 'https://unpkg.com/wavesurfer.js@7/dist/plugins/regions.esm.js'
+import WaveSurfer from 'wavesurfer.js'
 
 // WaveSurfer hook
 const useWavesurfer = (containerRef, options) => {

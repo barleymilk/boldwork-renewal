@@ -10,7 +10,7 @@ const Main = () => {
   return (
     <>
       <Container id="main">
-        <img class="logo" src="/bold/logo2.png" alt=""></img>
+        <img className="logo" src="/bold/logo2.png" alt=""></img>
         <h1 id="title">AI로 보다 똑똑한 상담을!</h1>
         <p id="subtitle">
           지금 바로 상담 내용을 자동으로 분석하고 정리해주는

@@ -215,80 +215,14 @@ export default function Analysis() {
       accessorFn: row => row.fluc,
     }
   ]
-  const [keywordData, setKeywordData] = useState([
-    {
-      id: 0,
-      rank: 1,
-      word: "보험료",
-      freq: 15,
-      fluc: 50,
-    },
-    {
-      id: 1,
-      rank: 2,
-      word: "건강",
-      freq: 12,
-      fluc: 75,
-    },
-    {
-      id: 2,
-      rank: 3,
-      word: "자동차",
-      freq: 8,
-      fluc: 50,
-    },
-    {
-      id: 3,
-      rank: 4,
-      word: "교통사고",
-      freq: 6,
-      fluc: 80,
-    },
-    {
-      id: 4,
-      rank: 5,
-      word: "주소지 이전",
-      freq: 4,
-      fluc: 60,
-    },
-    {
-      id: 5,
-      rank: 6,
-      word: "계약금",
-      freq: 2,
-      fluc: 50,
-    },
-    {
-      id: 6,
-      rank: 7,
-      word: "계약해지",
-      freq: 1,
-      fluc: 100,
-    }
-  ]);
-
-  const keywords = inferredData.keywords;
-
-  const getKeywordsData = () => {
-    const mappedKeywordData = keywords.map((keywordArray, index) => {
-      const word = keywordArray[0];
-      const freq = keywordArray[1];
-      const fluc = keywordArray[2];
-    
-      return {
-        id: index,
-        rank: index + 1,
-        word: word,
-        freq: freq,
-        fluc: fluc,
-      };
-    });
-    setKeywordData(mappedKeywordData);
-  }
-
-  useEffect(() => {
-    getKeywordsData();
-  }, [keywordData])
+  // Derive table rows from the API result without an effect/state update loop.
+  const keywordData = (inferredData.keywords ?? []).map(([word, freq, fluc], index) => ({
+    id: index,
+    rank: index + 1,
+    word,
+    freq,
+    fluc,
+  }));
 
   const getConversationData = async() => {
     try {

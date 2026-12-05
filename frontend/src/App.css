@@ -43,10 +43,10 @@
   --body-5: 12px;
 
   /* ICONS */
-  --avatar: url(/public/icons/avatar.png);
-  --link: url(/public/icons/link.png);
-  --kakao: url(/public/social/kakaotalk_logo.png);
-  --naver: url(/public/social/naver_logo.png);
+  --avatar: url(../public/icons/avatar.png);
+  --link: url(../public/icons/link.png);
+  --kakao: url(../public/social/kakaotalk_logo.png);
+  --naver: url(../public/social/naver_logo.png);
 }
 
 /* HEADINGS */
@@ -214,7 +214,7 @@ nav {
       rgba(34, 34, 34, 0.5),
       rgba(34, 34, 34, 0.5)
     ),
-    url("/public/bold/main_bg.png");
+    url("../public/bold/main_bg.png");
   width: 100%;
   max-height: calc(100vh - 80px);
   background-size: cover;

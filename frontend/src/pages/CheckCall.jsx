@@ -81,8 +81,8 @@ export default function CheckCall() {
 
       console.log(response.data);
       const { message, totalPage, data: responseData } = response.data;
-      const transformedData = responseData.map(({ customer_id, customer_name, customer_phone, creation_time, keyword }) => ({
-        id: customer_id,
+      const transformedData = responseData.map(({ conversation_id, customer_name, customer_phone, creation_time, keyword }) => ({
+        id: conversation_id,
         name: customer_name,
         phone: customer_phone,
         time: formatDate(creation_time),
