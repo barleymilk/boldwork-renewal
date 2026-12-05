@@ -1,0 +1,225 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css");
+@import url("https://cdn.jsdelivr.net/npm/@typopro/web-montserrat@3.7.5/TypoPRO-Montserrat.min.css");
+/* add to tailwind config later */
+
+:root {
+  /* COLORS - PRIMARY */
+  --primary-100-dark: #261dfe;
+  --primary-100: #372fff;
+  --primary-90: #4a42ff;
+  --primary-80: #5e57ff;
+  --primary-70: #716bff;
+  --primary-60: #8480ff;
+  --primary-50: #9894ff;
+  --primary-40: #aca8ff;
+  --primary-30: #bfbdff;
+  --primary-20: #d3d1ff;
+  --primary-10: #e6e5ff;
+  --primary-5: #fafaff;
+
+  /* COLORS - NEUTRAL */
+  --neutral-100: #030303;
+  --neutral-90: #1a1a1a;
+  --neutral-80: #333333;
+  --neutral-70: #4d4d4d;
+  --neutral-60: #4d4d4d;
+  --neutral-50: #808080;
+  --neutral-40: #999999;
+  --neutral-30: #b3b3b3;
+  --neutral-20: #cccccc;
+  --neutral-10: #e6e6e6;
+  --neutral-5: #f3f3f3;
+
+  /* COLORS - SYSTEM */
+  --warning: #ff4848;
+  --success: #07a320;
+  --timeline: #54adff;
+
+  /* FONT SIZES - BODY */
+  --body-1: 20px;
+  --body-2: 18px;
+  --body-3: 16px;
+  --body-4: 14px;
+  --body-5: 12px;
+
+  /* ICONS */
+  --avatar: url(/public/icons/avatar.png);
+  --link: url(/public/icons/link.png);
+  --kakao: url(/public/social/kakaotalk_logo.png);
+  --naver: url(/public/social/naver_logo.png);
+}
+
+/* HEADINGS */
+h1, h2, h3, h4, h5 {
+  font-weight: bold;
+}
+
+/* BOOTSTRAP CONFIG */
+/* custom large buttons
+.btn-primary, .btn-primary:hover, .btn-primary:active, .btn-primary:visited {
+  background-color: var(--primary-100) !important;
+  border: none !important;
+  font-size: var(--body-3) !important;
+  font-weight: bold !important;
+  height: 56px !important;
+  width: 190px !important;
+}
+*/
+/* custom radio and check buttons */
+.form-check-inline {
+  /*change spacing between inline buttons*/
+  diplay: inline-block;
+  margin-right: 32px !important;
+}
+.form-check-input:checked[type="radio"] {
+  /*custom radio*/
+  border-color: var(--primary-100);
+  background-color: var(--primary-100);
+  box-shadow: none !important;
+}
+.form-check-input:checked {
+  /*custom checked*/
+  border-color: var(--primary-100);
+  background-color: var(--primary-100);
+  box-shadow: none !important;
+}
+
+.nav-underline .nav-link.active {
+  color: var(--primary-100) !important;
+  border-bottom-color: var(--primary-100) !important;
+}
+.nav-underline .nav-link {
+  border-bottom: var(--neutral-10) solid !important;
+  margin: 0px !important;
+  padding-left: 15rem !important;
+  padding-right: 15rem !important;
+}
+
+/*override navigation link and hover colors*/
+.nav {
+  --bs-nav-link-color: var(--primary-100) !important;
+  --bs-nav-link-hover-color: var(--primary-100) !important;
+}
+.nav-underline {
+  --bs-nav-underline-gap: 0px !important;
+}
+
+* {
+  font-family: "Pretendard", sans-serif;
+}
+
+/* override form control padding and colors */
+.form-control {
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+  padding-left: 16px !important;
+  border-radius: 8px !important;
+  font-size: var(--body-3) !important;
+}
+.form-control:focus {
+  border-color: var(--primary-100) !important;
+  box-shadow: none !important;
+}
+
+/* override form label and text config */
+.form-text {
+  font-size: var(--body-5) !important;
+  color: var(--neutral-40) !important;
+  font-weight: normal !important;
+}
+.form-label {
+  font-size: var(--body-3) !important;
+  font-weight: 500 !important;
+}
+
+
+/* Navigation Menu */
+nav {
+  position: relative;
+  background-color: white;
+  width: 100%;
+  height: 80px;
+  text-align: center;
+  box-shadow: 0px 4px 26px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  display: inline-block;
+  margin: 0 38px;
+  padding-top: 0px;
+  /*vertical-align: middle;*/
+}
+
+.nav-link {
+  display: inline-block;
+  margin: 0px 38px;
+  font-size: var(--body-4);
+  color: var(--neutral);
+  text-decoration: none;
+}
+
+.nav-link:nth-last-of-type(-n + 3) {
+  color: var(--neutral-30);
+  margin: 0 16px;
+}
+.nav-link:nth-last-child(3) {
+  margin-left: 390px;
+}
+.nav-link:nth-last-child(2) {
+  cursor: default;
+}
+@media only screen and (max-width: 1300px) {
+  .nav-link:nth-last-child(3) {
+    margin-left: 190px;
+  }
+}
+
+
+/* Main Page */
+#main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  z-index: 1;
+  top: 35%;
+  left: 20%;
+}
+/*
+.logo {
+  width: 200px;
+  height: 62px;
+  clip-path: inset(0 137px 0 0);
+}
+*/
+.logo {
+  width: 62px;
+  height: 62px;
+}
+#title {
+  margin: 24px 0 0 0;
+  font-size: 61.16px;
+  color: white;
+  font-weight: bold;
+}
+#subtitle {
+  margin-top: 16px;
+  font-size: 24.26px;
+  color: white;
+  line-height: 35.23px;
+}
+#main_bg {
+  z-index: -1;
+  background-image: linear-gradient(
+      rgba(34, 34, 34, 0.5),
+      rgba(34, 34, 34, 0.5)
+    ),
+    url("/public/bold/main_bg.png");
+  width: 100%;
+  max-height: calc(100vh - 80px);
+  background-size: cover;
+}
+#main_button {
+  margin: 40px 0 0 0;
+  padding: 0;
+}

@@ -1,0 +1,28 @@
+# Dependencies and generated files
+node_modules/
+build/
+dist/
+coverage/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets.json
+*.pem
+*.key
+
+# Uploaded audio and model caches
+backend/app/audio/
+backend/audio/
+.huggingface/
+.cache/
