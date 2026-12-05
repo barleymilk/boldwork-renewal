@@ -13,6 +13,7 @@
 | `backend/` | 기존 FastAPI API 및 AI 분석 코드 |
 | `docs/legacy/` | 원본 통합 저장소 설정 보관용. 실행용이 아닙니다. |
 | `docs/ROADMAP.md` | 개편 순서와 완료 기준 |
+| `docs/BRANCH_CONVENTION.md` | 브랜치 이름 규칙과 작업 흐름 |
 | `docs/PROVENANCE.md` | 원본 저장소 및 가져온 커밋 |
 
 ## 주요 사용자 흐름
