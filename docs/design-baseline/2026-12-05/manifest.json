@@ -1,0 +1,109 @@
+{
+  "captured_date_kst": "2026-12-05",
+  "base_commit": "a52e554db3910e1a1b3ca46d4a7dead664a60acf",
+  "includes_uncommitted_changes": true,
+  "viewport_css_px": {
+    "width": 1280,
+    "height": 720
+  },
+  "device_pixel_ratio": 2,
+  "capture_mode": "fullPage",
+  "fixture_mode": true,
+  "files": [
+    {
+      "path": "docs/design-baseline/2026-12-05/images/01-conversation.jpg",
+      "bytes": 58833,
+      "sha256": "0ca49a9cc2317a93b57401d757d40b199c88229ff1443b3c7bbfece117992030"
+    },
+    {
+      "path": "docs/design-baseline/2026-12-05/images/02-analysis-keywords.jpg",
+      "bytes": 82469,
+      "sha256": "ef847ac77b717b4e71c45132e04e361fed3731201daa11e60cc6f526e456d8a1"
+    },
+    {
+      "path": "docs/design-baseline/2026-12-05/images/03-analysis-scores.jpg",
+      "bytes": 106855,
+      "sha256": "3b944a8c5f6409a4b1b488edee2afe24fa389adbd946800969f33ff3a7ea8c82"
+    },
+    {
+      "path": "docs/design-baseline/2026-12-05/images/04-customer-detail.jpg",
+      "bytes": 44318,
+      "sha256": "83579234d1c17f784759fcdd4609bf9331749c06c15707f3bd3e268cf2ad2913"
+    },
+    {
+      "path": "docs/design-baseline/2026-12-05/images/05-mypage-readonly.jpg",
+      "bytes": 37679,
+      "sha256": "83a2fb2a0ef553fa187f3c4c59a2c8881bd19a21777b0099dda5b41e5560c128"
+    },
+    {
+      "path": "docs/design-baseline/2026-12-05/images/06-mypage-edit.jpg",
+      "bytes": 42372,
+      "sha256": "dabd4fbc3a6ceb6c87fd19fa51086c5e77cadf0d2fc021531b2a656323f89d9e"
+    },
+    {
+      "path": "frontend/src/App.js",
+      "bytes": 4448,
+      "sha256": "aae050f0d82889843a0c9e06374c31ee16c0f1e231ec6ee90a7504f9af49989d"
+    },
+    {
+      "path": "frontend/src/App.css",
+      "bytes": 4844,
+      "sha256": "3394333c9805a26459448226baccc7248fdafb6843e1bc9d12421a4a698604a8"
+    },
+    {
+      "path": "frontend/src/styledComponents.js",
+      "bytes": 7909,
+      "sha256": "080a4308ec612a580f7cb8366fab423d881bea8460f2b971eeff107998da5895"
+    },
+    {
+      "path": "frontend/src/axios.js",
+      "bytes": 271,
+      "sha256": "4f5f2ba12783dc1aa49b664a96262bc8418290698b27b22c0afb398f3e5d12bf"
+    },
+    {
+      "path": "frontend/src/pages/Analysis.jsx",
+      "bytes": 16918,
+      "sha256": "c7a74af016f9b241cd884e56f44a59e5fb7ab522c9133b041da9d538aeca2f35"
+    },
+    {
+      "path": "frontend/src/pages/CustomerInfoDetail.jsx",
+      "bytes": 6531,
+      "sha256": "c94252631fb74c77eb9f51bd0bd991ef90b014d25c2f8ce1668da3071ab83f01"
+    },
+    {
+      "path": "frontend/src/pages/MyPage.jsx",
+      "bytes": 7157,
+      "sha256": "e1beb6dbc12fdaaace840c91f24ee6e8980f32c4fc3f4e1b92444d267cbbb2f2"
+    },
+    {
+      "path": "frontend/src/components/TextSphere.js",
+      "bytes": 689,
+      "sha256": "080ebe92a71c696268fffe7afa0ab6634ee7eea98adf8046667993e220783940"
+    },
+    {
+      "path": "frontend/src/components/Player.jsx",
+      "bytes": 4622,
+      "sha256": "f01bd83e2d00e9e6c06fb058c9d28277e580bc0ca3936a444294eef45d3cecfa"
+    },
+    {
+      "path": "frontend/src/components/scoreBoxes.jsx",
+      "bytes": 1373,
+      "sha256": "4fd4b55a57d855df6106aeed27f0ee5118b1a97fbc91f35e573cb1a9e7160dd7"
+    },
+    {
+      "path": "frontend/src/components/table.jsx",
+      "bytes": 2943,
+      "sha256": "4fd926d89d8e54c2cf276665ef26880ac311a305483673a0a77cc2f2a7ac1622"
+    },
+    {
+      "path": "frontend/src/preview/config.js",
+      "bytes": 177,
+      "sha256": "3191aa37c51ab62efb2b25ba281ab08d7a8d9d212b8b03797f6a2e561b0e245f"
+    },
+    {
+      "path": "frontend/src/preview/adapter.js",
+      "bytes": 2808,
+      "sha256": "fe9cd355fafcc084aca3df25afc201c9824e933f6b446930a89ed1e846b338c1"
+    }
+  ]
+}
